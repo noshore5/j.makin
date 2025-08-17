@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia Makin - Pirate Fantasy Author</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Merriweather:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Julia Makin</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#books" class="nav-link">Books</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Julia Makin</h1>
+                <p class="hero-subtitle">Weaver of Pirate Fantasy Tales</p>
+                <p class="hero-description">
+                    Embark on thrilling adventures across mystical seas where courage meets magic, 
+                    and every horizon promises a new legend.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#books" class="btn btn-primary">Explore Books</a>
+                    <a href="#about" class="btn btn-secondary">Meet the Author</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="book-stack">
+                    <div class="book book-1"></div>
+                    <div class="book book-2"></div>
+                    <div class="book book-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-waves">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Julia</h2>
+                    <p class="about-description">
+                        Julia Makin is a passionate storyteller who brings the golden age of piracy to life 
+                        through her captivating fantasy novels. With a deep love for maritime history and 
+                        magical realms, she weaves tales of brave souls navigating treacherous waters, 
+                        mystical islands, and legendary treasures.
+                    </p>
+                    <p class="about-description">
+                        Her stories blend historical authenticity with fantastical elements, creating 
+                        immersive worlds where readers can almost taste the salt spray and feel the 
+                        deck rolling beneath their feet. When she's not writing, Julia can be found 
+                        researching nautical lore or sailing on local waters for inspiration.
+                    </p>
+                    <div class="author-stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Published Books</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-label">Happy Readers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Awards</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="resources/authorphoto.jpg" alt="Julia Makin - Author Photo" class="author-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books" class="books">
+        <div class="container">
+            <h2 class="section-title">Latest Adventures</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="resources/crimson-tides-cover.svg" alt="Crimson Tides Book Cover" class="book-cover-image">
+                    </div>
+                    <div class="book-info">
+                        <h3>Crimson Tides</h3>
+                        <p class="book-series">The Seafarer Chronicles - Book 1</p>
+                        <p class="book-description">
+                            Captain Elara Blackwater discovers an ancient map that leads to the legendary 
+                            Siren's Crown, but dark magic and rival pirates stand in her way.
+                        </p>
+                        <div class="book-buttons">
+                            <a href="#" class="btn btn-small">Learn More</a>
+                            <a href="#" class="btn btn-small btn-outline">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="resources/storms-edge-cover.svg" alt="Storm's Edge Book Cover" class="book-cover-image">
+                    </div>
+                    <div class="book-info">
+                        <h3>Storm's Edge</h3>
+                        <p class="book-series">The Seafarer Chronicles - Book 2</p>
+                        <p class="book-description">
+                            The crew faces their greatest challenge yet as they navigate cursed waters 
+                            and confront the ghostly fleet of Captain Morgrim.
+                        </p>
+                        <div class="book-buttons">
+                            <a href="#" class="btn btn-small">Learn More</a>
+                            <a href="#" class="btn btn-small btn-outline">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="resources/treasures-call-cover.svg" alt="Treasure's Call Book Cover" class="book-cover-image">
+                    </div>
+                    <div class="book-info">
+                        <h3>Treasure's Call</h3>
+                        <p class="book-series">Standalone Novel</p>
+                        <p class="book-description">
+                            Young Marco inherits his grandfather's ship and discovers a family legacy 
+                            tied to the most sought-after treasure in the Caribbean.
+                        </p>
+                        <div class="book-buttons">
+                            <a href="#" class="btn btn-small">Learn More</a>
+                            <a href="#" class="btn btn-small btn-outline">Pre-Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join the Crew</h2>
+                <p>Get exclusive updates, behind-the-scenes content, and be the first to know about new releases.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Set Sail</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>julia@juliamakin.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-twitter"></i>
+                        <div>
+                            <h4>Twitter</h4>
+                            <p>@JuliaMakinBooks</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Instagram</h4>
+                            <p>@juliamakinauthor</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Julia Makin</h3>
+                    <p>Bringing pirate fantasy adventures to life, one tale at a time.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-goodreads"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#books">Books</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Latest Book</h4>
+                    <p>Crimson Tides - The Seafarer Chronicles Book 1</p>
+                    <a href="#" class="btn btn-small">Get Your Copy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Julia Makin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

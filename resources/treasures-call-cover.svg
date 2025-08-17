@@ -1,0 +1,85 @@
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="treasureBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#cd853f;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldTreasure" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b8860b;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="mapGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#f5deb3;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#f5deb3;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="200" height="300" fill="url(#treasureBg)"/>
+  
+  <!-- Treasure map background -->
+  <rect x="20" y="40" width="160" height="120" fill="#f5deb3" opacity="0.9" rx="5"/>
+  <ellipse cx="100" cy="100" rx="80" ry="60" fill="url(#mapGlow)"/>
+  
+  <!-- Map details -->
+  <g transform="translate(30, 50)">
+    <!-- Islands -->
+    <ellipse cx="30" cy="20" rx="12" ry="8" fill="#8b4513"/>
+    <ellipse cx="120" cy="35" rx="15" ry="10" fill="#8b4513"/>
+    <ellipse cx="70" cy="60" rx="20" ry="12" fill="#8b4513"/>
+    
+    <!-- Dotted path -->
+    <path d="M30 20 Q60 40 70 60 Q100 45 120 35" fill="none" stroke="#654321" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- X marks the spot -->
+    <g transform="translate(70, 60)">
+      <line x1="-8" y1="-8" x2="8" y2="8" stroke="#dc143c" stroke-width="3"/>
+      <line x1="8" y1="-8" x2="-8" y2="8" stroke="#dc143c" stroke-width="3"/>
+    </g>
+    
+    <!-- Compass on map -->
+    <g transform="translate(130, 80)">
+      <circle cx="0" cy="0" r="8" fill="none" stroke="#654321" stroke-width="1"/>
+      <path d="M0 -6 L2 0 L0 6 L-2 0 Z" fill="#dc143c"/>
+    </g>
+  </g>
+  
+  <!-- Treasure chest -->
+  <g transform="translate(100, 180)">
+    <!-- Chest base -->
+    <rect x="-25" y="0" width="50" height="25" fill="#8b4513" rx="3"/>
+    <!-- Chest lid -->
+    <path d="M-25 0 Q0 -15 25 0 L20 5 Q0 -8 -20 5 Z" fill="#a0522d"/>
+    <!-- Lock -->
+    <rect x="-3" y="8" width="6" height="8" fill="url(#goldTreasure)"/>
+    <!-- Keyhole -->
+    <circle cx="0" cy="12" r="2" fill="#654321"/>
+    <!-- Treasure spilling out -->
+    <circle cx="-15" cy="25" r="3" fill="url(#goldTreasure)"/>
+    <circle cx="10" cy="28" r="2" fill="url(#goldTreasure)"/>
+    <circle cx="18" cy="25" r="2.5" fill="url(#goldTreasure)"/>
+  </g>
+  
+  <!-- Compass rose (large) -->
+  <g transform="translate(40, 220)">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="url(#goldTreasure)" stroke-width="2"/>
+    <path d="M0 -16 L4 0 L0 16 L-4 0 Z" fill="url(#goldTreasure)"/>
+    <path d="M-16 0 L0 -4 L16 0 L0 4 Z" fill="url(#goldTreasure)"/>
+    <circle cx="0" cy="0" r="3" fill="url(#goldTreasure)"/>
+    <!-- Cardinal directions -->
+    <text x="0" y="-22" font-family="serif" font-size="8" fill="url(#goldTreasure)" text-anchor="middle">N</text>
+  </g>
+  
+  <!-- Title -->
+  <text x="100" y="250" font-family="serif" font-size="16" font-weight="bold" fill="url(#goldTreasure)" text-anchor="middle">TREASURE'S</text>
+  <text x="100" y="270" font-family="serif" font-size="16" font-weight="bold" fill="url(#goldTreasure)" text-anchor="middle">CALL</text>
+  
+  <!-- Author name -->
+  <text x="100" y="290" font-family="serif" font-size="10" fill="#ffd700" text-anchor="middle">JULIA MAKIN</text>
+  
+  <!-- Decorative border -->
+  <rect x="5" y="5" width="190" height="290" fill="none" stroke="url(#goldTreasure)" stroke-width="2"/>
+</svg>
